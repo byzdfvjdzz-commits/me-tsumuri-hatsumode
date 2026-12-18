@@ -1,2 +1,2 @@
 # me-tsumuri-hatsumode
-index.html
+目つむり初詣ルーレット
